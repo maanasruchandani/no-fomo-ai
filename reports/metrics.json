@@ -1,0 +1,15 @@
+{
+  "synthetic_test_macro_f1": 0.6817512637238803,
+  "real_test_macro_f1": 0.962478908029373,
+  "old_baseline_on_real_macro_f1": 0.4723012092341805,
+  "best_params": {
+    "clf__n_estimators": 200,
+    "clf__min_samples_leaf": 5,
+    "clf__max_features": "sqrt",
+    "clf__max_depth": "None"
+  },
+  "train_rows": {
+    "synthetic": 799,
+    "real": 20000
+  }
+}
